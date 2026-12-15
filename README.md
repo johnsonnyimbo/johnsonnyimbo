@@ -1,275 +1,77 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:050816,50:102A83,100:1677FF&text=JOHNSON%20NYIMBO&fontColor=FFFFFF&fontSize=50&fontAlignY=40&desc=LET'S%20TELL%20A%20STORY%20USING%20DATA&descAlignY=63&descSize=18&animation=twinkling&stroke=39A9FF&strokeWidth=1" width="100%" alt="Johnson Nyimbo — Let's Tell a Story Using Data"/>
-
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=39A9FF&center=true&vCenter=true&width=800&lines=Aspiring+Data+Engineer;Transforming+Raw+Data+Into+Meaningful+Insights;Building+With+SQL%2C+Python+%26+PostgreSQL;Learning+ETL%2C+Data+Pipelines+%26+Data+Modelling" alt="Animated introduction"/>
-</a>
-
-<br/>
-
-<a href="mailto:johnsonnyimbo20@gmail.com">
-<img src="https://img.shields.io/badge/CONTACT%20ME-007BFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact me"/>
-</a>
-<a href="https://github.com/johnsonnyimbo?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"/>
-</a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/STATUS-ACTIVELY%20SEEKING%20OPPORTUNITIES-111827?style=flat-square&labelColor=0057FF" alt="Seeking opportunities"/>
-<img src="https://img.shields.io/badge/LOCATION-DAR%20ES%20SALAAM%2C%20TZ-111827?style=flat-square&labelColor=0057FF" alt="Location"/>
-<img src="https://img.shields.io/badge/OPEN%20TO-REMOTE%20%26%20ON--SITE-111827?style=flat-square&labelColor=0057FF" alt="Remote and on-site"/>
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-Hi, I'm **Johnson Nyimbo**, a Computer Science student at the **Institute of Finance Management (IFM)** in Tanzania.
-
-I'm passionate about working with data, understanding how information flows through systems, and building solutions that turn raw data into something meaningful.
-
-My journey started with data analytics and business intelligence. Through practical projects, I've been developing skills in data cleaning, SQL, PostgreSQL, data exploration, and visualisation.
-
-However, my long-term ambition is to become a **Data Engineer**.
-
-I'm particularly interested in understanding how data is collected, transformed, stored, processed, and delivered reliably for analytics and decision-making.
-
-I want to grow beyond analysing data to building the systems and pipelines that make reliable analysis possible.
-
-### What drives me
-
-- 🗄️ Understanding databases and how data is organised.
-- 🔄 Learning how ETL/ELT processes transform raw data.
-- 🐍 Using Python to automate data processing.
-- ⚙️ Exploring data pipelines and workflow automation.
-- 📊 Understanding how clean, reliable data powers analytics and BI.
-
-**My philosophy: Ask meaningful questions. Work with the data. Build something useful. Tell the story.**
-
----
-
-## 🛠️ Skills & Technologies
-
-### 📊 Data Analytics & Business Intelligence
-
-<p>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111" alt="Power BI"/>
-<img src="https://img.shields.io/badge/SPSS-0B4DBA?style=for-the-badge&logo=ibm&logoColor=white" alt="SPSS"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
-</p>
-
-### 🗄️ Databases & Querying
-
-<p>
-<img src="https://img.shields.io/badge/SQL-0078D4?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-</p>
-
-### 💻 Programming & Development Tools
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</p>
-
-### 🌱 Growing Towards Data Engineering
-
-I'm actively developing my knowledge in:
-
-- Python for data processing and automation.
-- Advanced SQL and database design.
-- ETL/ELT concepts and data transformation.
-- Data pipelines and workflow orchestration.
-- Data modelling and data warehousing.
-- Cloud platforms and data infrastructure.
-
-*These are learning goals and areas of development, not claims of professional experience.*
-
----
-
-## 🚀 Featured Projects
-
-I use practical projects to strengthen my technical skills, investigate real-world questions, and build a portfolio that reflects my growth in data.
-
-### 🔴 1. Manchester United vs Brighton — Transfer Efficiency
-
-**Technologies:** Python · PostgreSQL · SQL · Power BI
-
-<a href="https://github.com/johnsonnyimbo/mufc-brighton-transfer-efficiency">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-007BFF?style=for-the-badge&logo=github&logoColor=white" alt="View project"/>
-</a>
-
-An investigation into whether transfer spending translates into playing time and on-pitch performance.
-
-The project compares Manchester United and Brighton & Hove Albion across the 2022/23–2025/26 seasons.
-
-**Questions explored:**
-- How much did each club spend and earn through transfers?
-- Do expensive signings become regular first-team players?
-- Is there a relationship between transfer fees and player contributions?
-- How much of each club's playing time goes to new signings?
-
-**What this project demonstrates:**
-- Data extraction and preparation using Python.
-- Relational database design and SQL analysis.
-- Data modelling and analytical thinking.
-- Communicating findings through Power BI dashboards.
-
-**Development:** Phase 1 focuses on transfer and playing-time analysis. Phase 2 will introduce deeper player-performance statistics.
-
----
-
-### 🏠 2. Nashville Housing Data Cleaning
-
-**Technologies:** PostgreSQL · SQL · Git · GitHub
-
-<a href="https://github.com/johnsonnyimbo/nashville-housing-data-cleaning">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-007BFF?style=for-the-badge&logo=github&logoColor=white" alt="View project"/>
-</a>
-
-A SQL project focused on transforming raw housing sales records into a cleaner and more consistent dataset.
-
-**Key work completed:**
-- Standardised date formats and data types.
-- Populated missing property addresses using SQL joins.
-- Standardised inconsistent land-use and vacancy values.
-- Identified and removed duplicate records.
-- Split property and owner addresses into separate fields.
-- Used validation queries to check data quality.
-
-**Next development stage:**
-- Build an Excel-based analysis of housing trends.
-- Create interactive Tableau visualisations.
-- Explore sale prices, property characteristics, and vacancy patterns.
-
-<badge color="info">Visualisation planned</badge>
-
----
-
-### 🦠 3. COVID-19 Data Analysis
-
-**Technologies:** SQL · PostgreSQL
-
-<a href="https://github.com/johnsonnyimbo/Covid-Analysis-Project">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-007BFF?style=for-the-badge&logo=github&logoColor=white" alt="View project"/>
-</a>
-
-A SQL-based exploration of COVID-19 datasets, investigating cases, deaths, vaccinations, and trends over time.
-
-**Project focus:**
-- Exploring case and death trends.
-- Investigating vaccination data.
-- Combining datasets using SQL joins.
-- Practising CTEs, aggregations, and window functions.
-- Extracting meaningful patterns from public-health data.
-
-**Next development stage:**
-- Create visualisations to communicate key findings.
-- Develop an interactive dashboard using Power BI or Tableau.
-- Present trends and comparisons through clear analytical storytelling.
-
-<badge color="info">Visualisation planned</badge>
-
----
-
-### 📦 4. Retail Inventory Hub
-
-**Technologies:** Java · Software Development · GitHub
-
-<a href="https://github.com/johnsonnyimbo/Retail-Inventory-Hub">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-007BFF?style=for-the-badge&logo=github&logoColor=white" alt="View project"/>
-</a>
-
-A software development project related to retail inventory management.
-
-This project reflects my broader Computer Science background and interest in building practical software solutions.
-
----
-
-## 🔄 My Approach to Data Projects
-
-I believe good data work requires more than writing queries or creating charts.
-
-My preferred workflow is:
-
-1. **Understand** — Define the problem and the questions to answer.
-2. **Collect** — Identify and obtain relevant datasets.
-3. **Clean** — Handle missing values, duplicates, and inconsistencies.
-4. **Transform** — Structure data into useful formats.
-5. **Analyse** — Use SQL, Python, and analytical methods to investigate patterns.
-6. **Visualise** — Present results through dashboards and reports.
-7. **Communicate** — Explain the findings and their significance.
-
-As I progress towards Data Engineering, I want to become increasingly involved in the processes that make this entire workflow reliable and scalable.
-
----
-
-## 🎯 Career Goals & Opportunities
-
-My long-term goal is to become a **Data Engineer**, building reliable data systems and pipelines that support analytics and business intelligence.
-
-I'm actively strengthening my foundation and looking for opportunities to learn, contribute, and gain practical experience.
-
-**Roles I'm interested in:**
-- Data Engineering Intern / Trainee
-- Junior Data Engineer
-- Data Analyst Intern / Junior Data Analyst
-- Business Intelligence Analyst Intern
-
-I'm open to remote and on-site opportunities.
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=johnsonnyimbo&show_icons=true&hide_border=true&bg_color=050816&title_color=39A9FF&text_color=E5E7EB&icon_color=39A9FF" alt="Johnson's GitHub statistics"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=johnsonnyimbo&layout=compact&hide_border=true&bg_color=050816&title_color=39A9FF&text_color=E5E7EB" alt="Most used languages"/>
-
-</div>
-
----
-
-## 📄 My CV / Resume
-
-Interested in my academic background, technical skills, and projects?
-
-**My CV will be available here soon.**
-
-<!--
-After uploading your CV PDF to the root of this repository,
-replace the sentence above with:
-
-[📥 View / Download My CV](./Johnson_Nyimbo_CV.pdf)
+<img src="assets/title.svg" width="100%" alt="SAFARI.EXE title screen in a comic burst (safari is Kiswahili for journey): starring Johnson Nyimbo. Software, IT and data; next level: data engineer. Press start.">
+
+<a href="mailto:johnsonnyimbo20@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email me"></a>
+<a href="https://wa.me/255743016449"><img src="assets/btn-whatsapp.svg" height="44" alt="WhatsApp me"></a>
+<a href="Johnson_John_Nyimbo_CV.pdf"><img src="assets/btn-cv.svg" height="44" alt="Download my CV (PDF)"></a>
+<a href="https://github.com/johnsonnyimbo?tab=repositories"><img src="assets/btn-repos.svg" height="44" alt="All my repositories"></a>
+<!-- After the portfolio is live on Vercel, uncomment and set the address:
+<a href="https://YOUR-SITE.vercel.app"><img src="assets/btn-portfolio.svg" height="44" alt="Play my portfolio"></a>
 -->
 
----
+**Hi, I'm Johnson.** Computer Science graduate (IFM, 2026) from Dar es Salaam, Tanzania.<br>
+I build software, I've supported real IT networks, and I turn data into answers.<br>
+All three lead to the same place: I'm working toward becoming a **data engineer**.
 
-## 🤝 Let's Connect
+</div>
+
+## Skill tree
+
+<img src="assets/skill-tree.svg" width="100%" alt="Skill tree. Three paths lead to one dream class, data engineer, where software, infrastructure and data meet. Software: Primary SIMS, Retail Inventory Hub, QR and GPS Attendance. IT and networks: Air Tanzania ICT trainee, Kisarawe Hospital system and network support. Data: transfer efficiency analysis, COVID-19 Global Monitor, Msaada Chap Chap. Training now: ETL, orchestration, warehousing.">
+
+## Projects
+
+<img src="assets/project-1.svg" width="100%" alt="Primary SIMS, built solo: a school information system for Tanzanian primary schools in English and Kiswahili. Laravel and Supabase, five roles, every access rule enforced twice in Laravel and PostgreSQL row-level security. Pilot-ready with 348 automated tests. Stack: Laravel 13, PHP, JavaScript, PostgreSQL, Supabase, PHPUnit.">
+
+<a href="https://github.com/johnsonnyimbo/Retail-Inventory-Hub"><img src="assets/project-2.svg" width="100%" alt="Retail Inventory Hub: a native Android stock and sales app in Java with Firebase sign-in, user roles and Firestore. Low-stock alerts, a sales cart with reports, and one-tap supplier calls."></a>
+
+<a href="https://github.com/johnsonnyimbo/mufc-brighton-transfer-efficiency"><img src="assets/project-3.svg" width="100%" alt="Does transfer money buy performance? Manchester United vs Brighton signings. Python, 14 SQL scripts and a seven-page Power BI report. Fee and output were unrelated; Brighton paid 8.2 million euros per 1,000 league minutes, United 15.6 million."></a>
+
+<a href="https://github.com/johnsonnyimbo/Covid-Analysis-Project"><img src="assets/project-4.svg" width="100%" alt="COVID-19 Global Monitor: 85,171 daily records across 219 locations, PostgreSQL views and an Excel dashboard. A 23 times vaccination gap between rich and poor countries; fixed a bug that made global totals about three times too high."></a>
+
+<img src="assets/project-5.svg" width="100%" alt="IT and networks experience. Air Tanzania ICT trainee: Active Directory, Sophos Firewall, network troubleshooting, softphones and user support. Kisarawe Hospital: GoTHoMIS user support, hardware faults, network and cabling, staff training.">
+
+**Also building** (no public repo yet)
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| Smart QR and GPS Attendance | Final-year project, team of five, I led the backend: a scan only counts in the right room at the right time | Laravel |
+| Msaada Chap Chap | Emergency ambulance dispatch for Tanzania, with spatial queries and SMS for people without smartphones. In development | PostGIS |
+
+*Primary SIMS is a private repo. Walkthrough on request.*
+
+## Inventory
+
+<img src="assets/inventory.svg" width="100%" alt="My stack. Data: SQL, PostgreSQL, PostGIS, Python, pandas, NumPy, Power BI, Excel, Tableau, SPSS. Software: PHP, Laravel, JavaScript, Java for Android, MySQL, Supabase, Firebase, Flutter and Dart, PHPUnit, Git and GitHub. IT and networks: Active Directory, Sophos Firewall, networking, VoIP, Windows, hardware.">
+
+<details>
+<summary>Stack as plain text</summary>
+
+- **Data:** SQL (joins, CTEs, window functions, views), PostgreSQL, PostGIS, Python (pandas, NumPy), Power BI, Excel (pivot tables, dashboards), Tableau, SPSS
+- **Software:** PHP and Laravel, JavaScript, Java (Android), Flutter and Dart, MySQL, Supabase, Firebase, PHPUnit, Git and GitHub
+- **IT and networks:** Active Directory, Sophos Firewall, network troubleshooting, VoIP, Windows, hardware
+- **Training now:** ETL and ELT, data modelling, pipeline orchestration, warehousing
+
+</details>
+
+## GitHub activity
+
+<img src="assets/activity.svg" width="100%" alt="My GitHub activity over the last 12 months: contribution grid, streaks, pull requests, code reviews, top languages and repos I have contributed to. Updated daily.">
+
+## Quest log
+
+- [x] BSc in Computer Science, Institute of Finance Management (2023 to 2026)
+- [x] ICT trainee, Air Tanzania Company Limited
+- [x] System and network support, Kisarawe Hospital
+- [x] Primary SIMS: 348 tests, built solo
+- [ ] Build an end-to-end data pipeline: ingest, transform, orchestrate, serve
+- [ ] First role in software, IT or data, on the way to data engineering
 
 <div align="center">
 
-<a href="mailto:johnsonnyimbo20@gmail.com">
-<img src="https://img.shields.io/badge/Email-johnsonnyimbo20%40gmail.com-007BFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Johnson"/>
-</a>
+<a href="mailto:johnsonnyimbo20@gmail.com"><img src="assets/continue.svg" width="100%" alt="Continue? Open to software, IT and data roles, Dar es Salaam or remote, aiming for data engineering. Email johnsonnyimbo20@gmail.com or WhatsApp +255 743 016 449."></a>
 
-<a href="https://github.com/johnsonnyimbo">
-<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
-</a>
-
-<br/><br/>
-
-### Let's tell a story using data.
-
-*Every dataset has a story. Let's uncover it.*
+<sub>All pixel art and comic panels in this profile are hand-built SVGs in this repo, with no outside services.</sub>
 
 </div>
